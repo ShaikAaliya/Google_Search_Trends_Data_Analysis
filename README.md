@@ -2,7 +2,7 @@
 
 ## About the Project
 
-I built this project to explore how Google search interest changes over time using Python. It collects search trend data for the keyword **Cloud Computing**, analyzes it using Pandas, and creates visualizations with Matplotlib. This project helped me practice basic data analysis, data cleaning, and data visualization.
+I built this project to analyze Google Search Trends data using Python. It collects search trend data for the keyword Cloud Computing, processes the data using Pandas, and creates visualizations with Matplotlib. Through this project, I gained hands-on experience in data collection, data analysis, and data visualization.
 
 ## Features
 
@@ -22,22 +22,27 @@ I built this project to explore how Google search interest changes over time usi
 
 ## Project Files
 
+## Project Files
+
+```
 Google_Search_Trends_Data_Analysis/
- -- collect_data.py
- -- analyze_data.py
- -- interest_over_time.csv
- -- interest_by_region.csv
- -- trend_graph.png
- -- top_regions.png
- -- monthly_average_trend.png
- -- README.md
- -- requirements.txt
+│
+├── collect_data.py
+├── analyze_data.py
+├── interest_over_time.csv
+├── interest_by_region.csv
+├── trend_graph.png
+├── top_regions.png
+├── monthly_average_trend.png
+├── README.md
+└── requirements.txt
+```
 
 ## How to Run
 
 1. Install the required libraries.
-2. Run 'collect_data.py' to collect the Google Trends data.
-3. Run 'analyze_data.py' to analyze the data and generate the charts.
+2. Run `collect_data.py` to collect Google Trends data.
+3. Run `analyze_data.py` to analyze the data and generate the visualizations.
 
 ## Output
 
@@ -55,3 +60,18 @@ Through this project, I learned how to:
 - Clean and process data using Pandas
 - Create data visualizations with Matplotlib
 - Perform basic trend analysis using Python
+
+## Sample Output
+
+### Search Interest Over Time
+![Trend Graph](trend_graph.png)
+
+### Top 10 Regions
+![Top Regions](top_regions.png)
+
+### Monthly Average Search Interest
+![Monthly Average](monthly_average_trend.png)
+
+## Conclusion
+
+This project demonstrates how Google Trends data can be collected, analyzed, and visualized using Python. It helped me strengthen my understanding of data analysis, data visualization, and working with real-world datasets.

@@ -23,15 +23,15 @@ I built this project to explore how Google search interest changes over time usi
 ## Project Files
 
 Google_Search_Trends_Data_Analysis/
-collect_data.py
-analyze_data.py
-interest_over_time.csv
-interest_by_region.csv
-trend_graph.png
-top_regions.png
-monthly_average_trend.png
-README.md
-requirements.txt
+ -- collect_data.py
+ -- analyze_data.py
+ -- interest_over_time.csv
+ -- interest_by_region.csv
+ -- trend_graph.png
+ -- top_regions.png
+ -- monthly_average_trend.png
+ -- README.md
+ -- requirements.txt
 
 ## How to Run
 
